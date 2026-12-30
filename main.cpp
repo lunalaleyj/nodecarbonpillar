@@ -9,6 +9,8 @@ static void run_ops() {
     count_knight_minimum_moves();
     count_omega_with_multiplicity();
     fold_ones_complement_sum();
+    build_difference_array();
+    char_frequency();
 }
 
 int main() {
