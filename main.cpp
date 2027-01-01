@@ -11,8 +11,6 @@ static void run_ops() {
     fold_ones_complement_sum();
     build_difference_array();
     char_frequency();
-    valid_parentheses_sequence();
-    count_sorted_runs();
 }
 
 int main() {
